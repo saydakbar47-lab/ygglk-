@@ -1,0 +1,13 @@
+
+body {
+    background: white;
+    text-align: center;
+}
+
+.card {
+    background: black;
+    color: white;
+    padding: 20px;
+    margin: 100px;
+    border-radius: 10px;
+}
